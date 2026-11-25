@@ -4,6 +4,46 @@
 
 const PROJECTS = [
 {
+  "id": "metal-barn-project",
+  "categories": [
+    "siding",
+    "soffit-gutters"
+  ],
+  "title": "New Metal Cladding Project \u2014 Barn-Style Building",
+  "location": "Project update \u00b7 November 2026",
+  "scopeLabel": "NEW PROJECT \u00b7 IN PROGRESS",
+  "description": "A new TwinLine metal cladding project is underway on this distinctive gambrel-roof building. Our work focuses on the metal exterior finish, soffit, fascia and trim details. Follow the transformation from the current construction stage to the finished exterior. The separately labelled AI concept illustrates a possible finished appearance based on the supplied design reference; colours and details are illustrative and may change. It is not a photo of completed work.",
+  "cover": "img/metal-barn-project/start-01.webp",
+  "photos": [
+    "img/metal-barn-project/start-01.webp",
+    "img/metal-barn-project/start-02.webp",
+    "img/metal-barn-project/start-03.webp",
+    "img/metal-barn-project/start-04.webp",
+    "img/metal-barn-project/start-05.webp",
+    "img/metal-barn-project/start-06.webp",
+    "img/metal-barn-project/concept.webp"
+  ],
+  "photoGroups": [
+    {
+      "title": "Work has started \u2014 November 2026",
+      "photos": [
+        "img/metal-barn-project/start-01.webp",
+        "img/metal-barn-project/start-02.webp",
+        "img/metal-barn-project/start-03.webp",
+        "img/metal-barn-project/start-04.webp",
+        "img/metal-barn-project/start-05.webp",
+        "img/metal-barn-project/start-06.webp"
+      ]
+    },
+    {
+      "title": "AI concept visualization \u2014 proposed appearance, not completed work",
+      "photos": [
+        "img/metal-barn-project/concept.webp"
+      ]
+    }
+  ]
+},
+{
   "id": "deveraux-heritage-versetta",
   "categories": [
     "stucco-stone"
