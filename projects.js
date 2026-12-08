@@ -4,6 +4,47 @@
 
 const PROJECTS = [
 {
+  "id": "hardie-stucco-retrofit",
+  "categories": [
+    "siding"
+  ],
+  "title": "Hardie Panel Retrofit — Original Facade Pattern",
+  "location": "Project update · December 2026",
+  "scopeLabel": "NEW PROJECT · IN PROGRESS",
+  "description": "A fresh exterior. The same architectural character. TwinLine has started installing Hardie fibre-cement panels over the existing stucco, recreating the original facade pattern with carefully planned panel sizes and joint lines. These photos show the existing finish, preparation and first installed panels. From a single wall to a larger exterior renovation, thoughtful layout and attention to detail make the difference. Planning an exterior upgrade? Send us photos through our free estimate form to discuss your project. Work is in progress; these are not final completion photos.",
+  "cover": "img/hardie-stucco-retrofit/6658.webp",
+  "photos": [
+    "img/hardie-stucco-retrofit/6623.webp",
+    "img/hardie-stucco-retrofit/6624.webp",
+    "img/hardie-stucco-retrofit/6625.webp",
+    "img/hardie-stucco-retrofit/6626.webp",
+    "img/hardie-stucco-retrofit/6627.webp",
+    "img/hardie-stucco-retrofit/6628.webp",
+    "img/hardie-stucco-retrofit/6629.webp",
+    "img/hardie-stucco-retrofit/6658.webp"
+  ],
+  "photoGroups": [
+    {
+      "title": "Existing facade and preparation",
+      "photos": [
+        "img/hardie-stucco-retrofit/6623.webp",
+        "img/hardie-stucco-retrofit/6624.webp",
+        "img/hardie-stucco-retrofit/6625.webp",
+        "img/hardie-stucco-retrofit/6626.webp",
+        "img/hardie-stucco-retrofit/6627.webp",
+        "img/hardie-stucco-retrofit/6628.webp",
+        "img/hardie-stucco-retrofit/6629.webp"
+      ]
+    },
+    {
+      "title": "First installed panels — work in progress",
+      "photos": [
+        "img/hardie-stucco-retrofit/6658.webp"
+      ]
+    }
+  ]
+},
+{
   "id": "metal-barn-project",
   "categories": [
     "siding",
