@@ -4,6 +4,63 @@
 
 const PROJECTS = [
 {
+  "id": "private-garage-hardie",
+  "categories": [
+    "siding"
+  ],
+  "title": "Private Garage \u2014 Hardie Siding & Trim",
+  "location": "Completed \u00b7 December 2026",
+  "scopeLabel": "COMPLETED PROJECT",
+  "description": "Your garage deserves curb appeal, too. Completed this week, this private garage exterior features white Hardie lap siding, contrasting black trim and board-and-batten gable accents. Follow the transformation from exposed sheathing through housewrap and installation to the finished siding and detailed octagonal window surround. Clean lines and thoughtful details bring the garage together with the home. Planning an exterior upgrade? Contact TwinLine for a free estimate. The AI concept was created afterwards from completed-project photos as an illustration; it is not an original owner-approved design.",
+  "cover": "img/private-garage-hardie/after-01.webp",
+  "photos": [
+    "img/private-garage-hardie/after-01.webp",
+    "img/private-garage-hardie/after-02.webp",
+    "img/private-garage-hardie/after-03.webp",
+    "img/private-garage-hardie/after-04.webp",
+    "img/private-garage-hardie/after-05.webp",
+    "img/private-garage-hardie/concept.webp",
+    "img/private-garage-hardie/before-01.webp",
+    "img/private-garage-hardie/before-02.webp",
+    "img/private-garage-hardie/before-03.webp",
+    "img/private-garage-hardie/during-01.webp",
+    "img/private-garage-hardie/during-02.webp"
+  ],
+  "photoGroups": [
+    {
+      "title": "Finished exterior",
+      "photos": [
+        "img/private-garage-hardie/after-01.webp",
+        "img/private-garage-hardie/after-02.webp",
+        "img/private-garage-hardie/after-03.webp",
+        "img/private-garage-hardie/after-04.webp",
+        "img/private-garage-hardie/after-05.webp"
+      ]
+    },
+    {
+      "title": "AI concept \u2014 retrospective illustration based on finished photos",
+      "photos": [
+        "img/private-garage-hardie/concept.webp"
+      ]
+    },
+    {
+      "title": "Before exterior finishing",
+      "photos": [
+        "img/private-garage-hardie/before-01.webp",
+        "img/private-garage-hardie/before-02.webp",
+        "img/private-garage-hardie/before-03.webp"
+      ]
+    },
+    {
+      "title": "Preparation and installation",
+      "photos": [
+        "img/private-garage-hardie/during-01.webp",
+        "img/private-garage-hardie/during-02.webp"
+      ]
+    }
+  ]
+},
+{
   "id": "hardie-stucco-retrofit",
   "categories": [
     "siding"
