@@ -50,12 +50,17 @@ const PROJECTS = [
     "siding",
     "soffit-gutters"
   ],
-  "title": "New Metal Cladding Project \u2014 Barn-Style Building",
-  "location": "Project update \u00b7 November 2026",
-  "scopeLabel": "NEW PROJECT \u00b7 IN PROGRESS",
-  "description": "A new TwinLine metal cladding project is underway on this distinctive gambrel-roof building. Our work focuses on the metal exterior finish, soffit, fascia and trim details. Follow the transformation from the current construction stage to the finished exterior. The separately labelled AI concept illustrates a possible finished appearance based on the supplied design reference; colours and details are illustrative and may change. It is not a photo of completed work.",
-  "cover": "img/metal-barn-project/start-01.webp",
+  "title": "Metal Cladding Project \u2014 Barn-Style Building",
+  "location": "Project update \u00b7 December 2026",
+  "scopeLabel": "PREPARATION UNDERWAY \u00b7 IN PROGRESS",
+  "description": "The next stage of our barn-style metal cladding project is underway. December photos show housewrap installed across the walls and taped seams, with preparation continuing ahead of the metal exterior finish. A great-looking exterior starts with the details beneath it. Follow the project from the original construction stage through preparation to the upcoming cladding, soffit, fascia and trim work. The project is ongoing. The separately labelled AI concept is illustrative, not a photo of completed work; colours and details may change. Planning a metal exterior? Contact TwinLine for a free estimate.",
+  "cover": "img/metal-barn-project/dec-6659.webp",
   "photos": [
+    "img/metal-barn-project/dec-6659.webp",
+    "img/metal-barn-project/dec-6660.webp",
+    "img/metal-barn-project/dec-6661.webp",
+    "img/metal-barn-project/dec-6662.webp",
+    "img/metal-barn-project/dec-6663.webp",
     "img/metal-barn-project/start-01.webp",
     "img/metal-barn-project/start-02.webp",
     "img/metal-barn-project/start-03.webp",
@@ -65,6 +70,16 @@ const PROJECTS = [
     "img/metal-barn-project/concept.webp"
   ],
   "photoGroups": [
+    {
+      "title": "December 2026 \u2014 wall preparation and housewrap progress",
+      "photos": [
+        "img/metal-barn-project/dec-6659.webp",
+        "img/metal-barn-project/dec-6660.webp",
+        "img/metal-barn-project/dec-6661.webp",
+        "img/metal-barn-project/dec-6662.webp",
+        "img/metal-barn-project/dec-6663.webp"
+      ]
+    },
     {
       "title": "Work has started \u2014 November 2026",
       "photos": [
