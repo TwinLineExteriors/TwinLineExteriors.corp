@@ -67,10 +67,12 @@ const PROJECTS = [
   ],
   "title": "Hardie Panel Retrofit — Original Facade Pattern",
   "location": "Project update · December 2026",
-  "scopeLabel": "NEW PROJECT · IN PROGRESS",
-  "description": "A fresh exterior. The same architectural character. TwinLine has started installing Hardie fibre-cement panels over the existing stucco, recreating the original facade pattern with carefully planned panel sizes and joint lines. These photos show the existing finish, preparation and first installed panels. From a single wall to a larger exterior renovation, thoughtful layout and attention to detail make the difference. Planning an exterior upgrade? Send us photos through our free estimate form to discuss your project. Work is in progress; these are not final completion photos.",
-  "cover": "img/hardie-stucco-retrofit/6658.webp",
+  "scopeLabel": "PRECISION IN THE DETAILS · IN PROGRESS",
+  "description": "Clean lines start long before the final panel goes up. Our Hardie panel retrofit is moving forward with careful layout, neatly aligned preparation and attention to the details around windows, doors and corners. We are recreating the original facade pattern over the existing stucco, so the refreshed exterior keeps its architectural character. These December 9 progress photos show the preparation behind a considered finish: measured lines, planned transitions and a consistent layout. Your exterior is one of the first things people notice. Make every detail count with TwinLine. Planning a siding renovation? Send us your project photos and request a free estimate at twinlinepro.com/free-estimate.html. Installation is ongoing.",
+  "cover": "img/hardie-stucco-retrofit/dec9-6738.jpg",
   "photos": [
+    "img/hardie-stucco-retrofit/dec9-6738.jpg",
+    "img/hardie-stucco-retrofit/dec9-6739.jpg",
     "img/hardie-stucco-retrofit/6623.webp",
     "img/hardie-stucco-retrofit/6624.webp",
     "img/hardie-stucco-retrofit/6625.webp",
@@ -81,6 +83,13 @@ const PROJECTS = [
     "img/hardie-stucco-retrofit/6658.webp"
   ],
   "photoGroups": [
+    {
+      "title": "December 9, 2026 — precise layout and preparation in progress",
+      "photos": [
+        "img/hardie-stucco-retrofit/dec9-6738.jpg",
+        "img/hardie-stucco-retrofit/dec9-6739.jpg"
+      ]
+    },
     {
       "title": "Existing facade and preparation",
       "photos": [
