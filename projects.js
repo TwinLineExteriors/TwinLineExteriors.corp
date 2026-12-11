@@ -68,9 +68,14 @@ const PROJECTS = [
   "title": "Hardie Panel Retrofit — Original Facade Pattern",
   "location": "Project update · December 2026",
   "scopeLabel": "PRECISION IN THE DETAILS · IN PROGRESS",
-  "description": "Clean lines start long before the final panel goes up. Our Hardie panel retrofit is moving forward with careful layout, neatly aligned preparation and attention to the details around windows, doors and corners. We are recreating the original facade pattern over the existing stucco, so the refreshed exterior keeps its architectural character. These December 9 progress photos show the preparation behind a considered finish: measured lines, planned transitions and a consistent layout. Your exterior is one of the first things people notice. Make every detail count with TwinLine. Planning a siding renovation? Send us your project photos and request a free estimate at twinlinepro.com/free-estimate.html. Installation is ongoing.",
-  "cover": "img/hardie-stucco-retrofit/dec9-6738.jpg",
+  "description": "The original pattern. A fresh new exterior taking shape. Our Hardie panel retrofit has moved from preparation into visible progress, with more panels installed across the walls and around the windows and door. The staggered layout recreates the existing facade pattern, while clean horizontal lines and carefully planned joints bring the design together. These December 10 photos capture another productive day on site. Thoughtful layout makes a difference you can see. Planning your own exterior transformation? Contact TwinLine for a free estimate at twinlinepro.com/free-estimate.html. Installation and finishing remain in progress.",
+  "cover": "img/hardie-stucco-retrofit/dec10-6770.jpg",
   "photos": [
+    "img/hardie-stucco-retrofit/dec10-6770.jpg",
+    "img/hardie-stucco-retrofit/dec10-6771.jpg",
+    "img/hardie-stucco-retrofit/dec10-6768.jpg",
+    "img/hardie-stucco-retrofit/dec10-6767.jpg",
+    "img/hardie-stucco-retrofit/dec10-6769.jpg",
     "img/hardie-stucco-retrofit/dec9-6738.jpg",
     "img/hardie-stucco-retrofit/dec9-6739.jpg",
     "img/hardie-stucco-retrofit/6623.webp",
@@ -83,6 +88,16 @@ const PROJECTS = [
     "img/hardie-stucco-retrofit/6658.webp"
   ],
   "photoGroups": [
+    {
+      "title": "December 10, 2026 — panel installation taking shape",
+      "photos": [
+        "img/hardie-stucco-retrofit/dec10-6770.jpg",
+        "img/hardie-stucco-retrofit/dec10-6771.jpg",
+        "img/hardie-stucco-retrofit/dec10-6768.jpg",
+        "img/hardie-stucco-retrofit/dec10-6767.jpg",
+        "img/hardie-stucco-retrofit/dec10-6769.jpg"
+      ]
+    },
     {
       "title": "December 9, 2026 — precise layout and preparation in progress",
       "photos": [
@@ -110,6 +125,7 @@ const PROJECTS = [
     }
   ]
 },
+
 {
   "id": "metal-barn-project",
   "categories": [
