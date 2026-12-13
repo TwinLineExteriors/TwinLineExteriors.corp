@@ -123,3 +123,4 @@ html{scroll-behavior:smooth;scroll-padding-top:110px}body{background:var(--bg);c
 .estimate-form button:disabled{opacity:.65;cursor:wait}
 
 .project-stage{margin:40px 0 55px}.project-stage h2{font-size:28px;margin-bottom:22px}#sub{max-width:850px}
+.call-btn{display:none}@media(max-width:1000px){.header{gap:10px}.call-btn{display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 16px;border-radius:999px;background:var(--text);color:#fff;font-size:14px;font-weight:750;white-space:nowrap}.call-btn:hover{background:#2c4e45}.call-btn svg{flex:none}}@media(max-width:440px){.call-btn{width:44px;padding:0;justify-content:center}.call-btn span{display:none}.call-btn svg{width:18px;height:18px}}@media(max-width:380px){.brand-text small{letter-spacing:.6px}}
