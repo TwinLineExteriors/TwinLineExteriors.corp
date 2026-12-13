@@ -1,7 +1,10 @@
 function projectCard(p) {
   const a = document.createElement('a'); a.className = 'card'; a.href = 'project.html?id=' + encodeURIComponent(p.id);
   const thumb = document.createElement('div'); thumb.className = 'thumb';
-  const img = document.createElement('img'); img.src = p.cover; img.alt = p.title + ' — TwinLine project'; img.loading = 'lazy'; thumb.append(img);
+  // Light 800x500 thumbnail from img/thumbs/<id>.webp; falls back to the full cover if it is missing.
+  const img = document.createElement('img'); img.width = 800; img.height = 500; img.decoding = 'async';
+  img.addEventListener('error', () => { if (img.src.indexOf('img/thumbs/') !== -1) img.src = p.cover; }, { once: true });
+  img.src = 'img/thumbs/' + encodeURIComponent(p.id) + '.webp'; img.alt = p.title + ' — TwinLine project'; img.loading = 'lazy'; thumb.append(img);
   const meta = document.createElement('div'); meta.className = 'meta';
   const label = document.createElement('p'); label.className = 'sub'; label.textContent = (p.scopeLabel || 'EXTERIOR') + ' / ' + (p.location || 'PROJECT GALLERY');
   const title = document.createElement('h3'); title.className = 'title'; title.textContent = p.title;
