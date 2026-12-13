@@ -67,10 +67,19 @@ const PROJECTS = [
   ],
   "title": "Hardie Panel Retrofit — Original Facade Pattern",
   "location": "Project update · December 2026",
-  "scopeLabel": "PRECISION IN THE DETAILS · IN PROGRESS",
-  "description": "The original pattern. A fresh new exterior taking shape. Our Hardie panel retrofit has moved from preparation into visible progress, with more panels installed across the walls and around the windows and door. The staggered layout recreates the existing facade pattern, while clean horizontal lines and carefully planned joints bring the design together. These December 10 photos capture another productive day on site. Thoughtful layout makes a difference you can see. Planning your own exterior transformation? Contact TwinLine for a free estimate at twinlinepro.com/free-estimate.html. Installation and finishing remain in progress.",
-  "cover": "img/hardie-stucco-retrofit/dec10-6770.jpg",
+  "scopeLabel": "WEEKEND PROGRESS · PRECISION IN EVERY DETAIL",
+  "description": "Weekend progress, with precision in every detail. Our Hardie panel retrofit continues to take shape, following the original facade pattern with aligned horizontal joints, carefully fitted panels and crisp trim around windows, doors and corners. These December 13 photos show the latest installation progress and a close-up of the straight base trim. We bring the same attention to layout and detail to every stage of the job. Planning an exterior upgrade in Calgary or the surrounding area? Contact TwinLine for a free estimate. Installation and finishing remain in progress.",
+  "cover": "img/hardie-stucco-retrofit/dec13-6882.webp",
   "photos": [
+    "img/hardie-stucco-retrofit/dec13-6882.webp",
+    "img/hardie-stucco-retrofit/dec13-6881.webp",
+    "img/hardie-stucco-retrofit/dec13-6883.webp",
+    "img/hardie-stucco-retrofit/dec13-6880.webp",
+    "img/hardie-stucco-retrofit/dec13-6879.webp",
+    "img/hardie-stucco-retrofit/dec13-6885.webp",
+    "img/hardie-stucco-retrofit/dec13-6884.webp",
+    "img/hardie-stucco-retrofit/dec13-6878.webp",
+
     "img/hardie-stucco-retrofit/dec10-6770.jpg",
     "img/hardie-stucco-retrofit/dec10-6771.jpg",
     "img/hardie-stucco-retrofit/dec10-6768.jpg",
@@ -88,6 +97,19 @@ const PROJECTS = [
     "img/hardie-stucco-retrofit/6658.webp"
   ],
   "photoGroups": [
+    {
+      "title": "December 13, 2026 \u2014 weekend progress and clean lines",
+      "photos": [
+            "img/hardie-stucco-retrofit/dec13-6882.webp",
+            "img/hardie-stucco-retrofit/dec13-6881.webp",
+            "img/hardie-stucco-retrofit/dec13-6883.webp",
+            "img/hardie-stucco-retrofit/dec13-6880.webp",
+            "img/hardie-stucco-retrofit/dec13-6879.webp",
+            "img/hardie-stucco-retrofit/dec13-6885.webp",
+            "img/hardie-stucco-retrofit/dec13-6884.webp",
+            "img/hardie-stucco-retrofit/dec13-6878.webp"
+      ]
+},
     {
       "title": "December 10, 2026 — panel installation taking shape",
       "photos": [
