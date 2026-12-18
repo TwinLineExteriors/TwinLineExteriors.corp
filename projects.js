@@ -66,11 +66,21 @@ const PROJECTS = [
     "siding"
   ],
   "title": "Hardie Panel Retrofit — Original Facade Pattern",
-  "location": "Project update · December 2026",
-  "scopeLabel": "WEEKEND PROGRESS · PRECISION IN EVERY DETAIL",
-  "description": "Weekend progress, with precision in every detail. Our Hardie panel retrofit continues to take shape, following the original facade pattern with aligned horizontal joints, carefully fitted panels and crisp trim around windows, doors and corners. These December 13 photos show the latest installation progress and a close-up of the straight base trim. We bring the same attention to layout and detail to every stage of the job. Planning an exterior upgrade in Calgary or the surrounding area? Contact TwinLine for a free estimate. Installation and finishing remain in progress.",
-  "cover": "img/hardie-stucco-retrofit/dec13-6882.webp",
+  "location": "Completed · December 2026",
+  "scopeLabel": "PROJECT COMPLETE",
+  "description": "Our Hardie panel retrofit is complete, and the client is happy with the result. The new panels follow the original facade pattern, with consistent joints and carefully fitted trim around windows, doors and corners. Explore the finished photos below, along with earlier stages of the work. Planning an exterior upgrade in Calgary or the surrounding area? Contact TwinLine for a free estimate.",
+  "cover": "img/hardie-stucco-retrofit/completed-6999.webp",
   "photos": [
+    "img/hardie-stucco-retrofit/completed-6999.webp",
+    "img/hardie-stucco-retrofit/completed-7002.webp",
+    "img/hardie-stucco-retrofit/completed-7003.webp",
+    "img/hardie-stucco-retrofit/completed-7001.webp",
+    "img/hardie-stucco-retrofit/completed-6998.webp",
+    "img/hardie-stucco-retrofit/completed-6997.webp",
+    "img/hardie-stucco-retrofit/completed-6996.webp",
+    "img/hardie-stucco-retrofit/completed-6995.webp",
+    "img/hardie-stucco-retrofit/completed-7004.webp",
+    "img/hardie-stucco-retrofit/completed-7005.webp",
     "img/hardie-stucco-retrofit/dec13-6882.webp",
     "img/hardie-stucco-retrofit/dec13-6881.webp",
     "img/hardie-stucco-retrofit/dec13-6883.webp",
@@ -97,6 +107,7 @@ const PROJECTS = [
     "img/hardie-stucco-retrofit/6658.webp"
   ],
   "photoGroups": [
+    {"title":"Completed project — December 2026","photos":["img/hardie-stucco-retrofit/completed-6999.webp","img/hardie-stucco-retrofit/completed-7002.webp","img/hardie-stucco-retrofit/completed-7003.webp","img/hardie-stucco-retrofit/completed-7001.webp","img/hardie-stucco-retrofit/completed-6998.webp","img/hardie-stucco-retrofit/completed-6997.webp","img/hardie-stucco-retrofit/completed-6996.webp","img/hardie-stucco-retrofit/completed-6995.webp","img/hardie-stucco-retrofit/completed-7004.webp","img/hardie-stucco-retrofit/completed-7005.webp"]},
     {
       "title": "December 13, 2026 \u2014 weekend progress and clean lines",
       "photos": [
